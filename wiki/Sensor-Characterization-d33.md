@@ -6,11 +6,11 @@
 
 ```mermaid
 flowchart LR
-  GUI[LabVIEW GUI<br/>swept sine] --> DAQ[NI DAQ] --> PA[Power amplifier<br/>B&K 2706] --> SH[Minishaker<br/>B&K 4810]
-  SH --> FT[Force transducer<br/>PCB 208C01] --> IND[Spherical indenter<br/>R = 4 mm] --> SK[E-skin patch<br/>+ elastomer cover]
-  FT --> COND[Signal conditioner<br/>PCB 482C54] --> DAQ
-  SK --> CA[Charge amplifier] --> DAQ
-  LASER[Laser displacement<br/>Waycon LAS TM10] -. preload .-> SK
+  GUI["LabVIEW GUI<br/>swept sine"] --> DAQ["NI DAQ"] --> PA["Power amplifier<br/>B&K 2706"] --> SH["Minishaker<br/>B&K 4810"]
+  SH --> FT["Force transducer<br/>PCB 208C01"] --> IND["Spherical indenter<br/>R = 4 mm"] --> SK["E-skin patch<br/>+ elastomer cover"]
+  FT --> COND["Signal conditioner<br/>PCB 482C54"] --> DAQ
+  SK --> CA["Charge amplifier"] --> DAQ
+  LASER["Laser displacement<br/>Waycon LAS TM10"] -. preload .-> SK
 ```
 
 | Item | Model / value |

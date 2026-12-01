@@ -4,12 +4,12 @@
 
 ```mermaid
 flowchart LR
-  F[Contact force] --> E[Elastomer cover] --> S[PVDF taxel<br/>Q ≈ |d33|·κ·F]
-  S --> AFE[Analog front-end<br/>charge amp / TIA / switched integrator]
-  AFE --> ADC[ADC] --> MCU[MCU / FPGA<br/>acquisition firmware]
-  MCU --> P[Processing<br/>force reconstruction, features]
-  P --> ML[Embedded ML<br/>classification, slip, texture...]
-  MCU --> PC[Host PC<br/>logging, datasets]
+  F["Contact force"] --> E["Elastomer cover"] --> S["PVDF taxel<br/>Q ≈ |d33|·κ·F"]
+  S --> AFE["Analog front-end<br/>charge amp / TIA / switched integrator"]
+  AFE --> ADC["ADC"] --> MCU["MCU / FPGA<br/>acquisition firmware"]
+  MCU --> P["Processing<br/>force reconstruction, features"]
+  P --> ML["Embedded ML<br/>classification, slip, texture..."]
+  MCU --> PC["Host PC<br/>logging, datasets"]
 ```
 
 ## Requirements
