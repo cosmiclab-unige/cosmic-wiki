@@ -25,7 +25,7 @@ Bench measurements and sensor characterisation (the [d33 setup](Sensor-Character
 
 ## Switched integrator (DDC232): many channels, digital output
 
-Artificial skin with tens or hundreds of taxels (for example the 64-channel [16MV1 Board](16MV1-Board)). There is no analog high-pass, the range is programmable, the dynamic range is ≈ 105 dB, the sinc gives built-in anti-aliasing, and you get 32 channels per chip at 7 mW per channel. The costs are a unipolar input (hence a pedestal), force reconstruction by summing (drift, √N noise), fixed windows, and the need for an MCU.
+Artificial skin with tens or hundreds of taxels (for example the 64-channel [16MV1 Board](16MV1-Board)). There is no analog high-pass, the range is programmable, the dynamic range is ≈ 105 dB, the sinc gives built-in anti-aliasing, and you get 32 channels per chip at ≈ 10 mW per channel (DDC232CK). The costs are a unipolar input (hence a pedestal), force reconstruction by summing (drift, √N noise), fixed windows, and the need for an MCU.
 
 | | Charge amp + ADC | Switched integrator (DDC232) |
 |---|---|---|

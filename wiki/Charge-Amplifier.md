@@ -57,7 +57,7 @@ The op-amp voltage noise $e_n$ is amplified by the noise gain $1/\beta = 1 + C_s
 
 $$q_n \approx e_n\thinspace (C_s + C_f)$$
 
-> **Every picofarad at the input increases the noise.** Keep traces short, put the front-end close to the sensor, and choose connectors with care. This is the reason for the finger-mounted boards (see [Interface Boards](Interface-Boards)).
+> **Every picofarad at the input increases the noise.** Keep traces short, put the front-end close to the sensor, and choose connectors with care. This is the reason for the finger-mounted boards (see [Interface Boards](Interface-Boards)). The DDC232 datasheet makes it concrete (range 7): 1.68 fC rms with nothing connected, 1.93 fC with 47 pF, 2.52 fC with 150 pF, 3.5 fC with 330 pF.
 
 ### Choosing C_f
 

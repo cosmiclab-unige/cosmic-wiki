@@ -26,7 +26,7 @@ $$I_{off} = \frac{4.096\ \text{V}}{13\ \text{M}\Omega} \approx 315\ \text{nA},\q
 
 ![Offset injection](images/offset_16mv1.svg)
 
-With **range 7** (350 pC), the pedestal sits at ≈ 45 % of full scale. The rest code is ≈ 0.45 × 2²⁰ ≈ **472 000**. A 50 fC ramp sample adds only ≈ 150 LSB on top. The signal can swing ±157 pC per window, i.e. $|\dot F|$ up to ~12 000 N/s.
+With **range 7** (350 pC), the pedestal sits at ≈ 45 % of full scale. A zero input gives code 4096 (`0x01000`, a built-in offset of ≈ 0.4 % FS for the negative range, datasheet Table 12), so the rest code is ≈ 4096 + 0.45 × 2²⁰ ≈ **476 000** at 20 bit (≈ 29 700 with the 16-bit words used in the lab). A 50 fC ramp sample adds only ≈ 150 LSB on top. The signal can swing ±157 pC per window, i.e. $|\dot F|$ up to ~12 000 N/s.
 
 Notes:
 
@@ -63,7 +63,12 @@ The bottleneck is **front-end noise, offset stability and input parasitic capaci
 
 ## In the lab: 16-bit instead of 20-bit words
 
-**We collect data with the DDC232 in 16-bit output mode.** The integrator, the ΔΣ modulator and the digital filter are unchanged: the chip simply drops the 4 least significant bits of the 20-bit result. So the analog noise $\sigma_n$, the full scale, the pedestal and the bandwidth do **not** change. Only the quantization step changes, and with it the quantization noise added on top of $\sigma_n$. (Truncation vs rounding only shifts the output by at most ½ LSB, which is removed with the baseline $\hat y_0$.)
+**We collect data with the DDC232 in 16-bit output mode.** It is selected by the `Format` bit of the configuration register (`Format` = 1: 20 bit; `Format` = 0: 16 bit).
+
+The integrator, the ΔΣ modulator and the digital filter are unchanged. In the words of the datasheet (Table 12): *"when Format = 0, the lower 4 bits are truncated so that only 16 bits are used. Note that the LSB size is 16 times bigger."* So the analog noise $\sigma_n$, the full scale, the pedestal and the bandwidth do **not** change. Only the quantization step changes, and with it the quantization noise added on top of $\sigma_n$.
+
+- Truncation (instead of rounding) shifts the output down by ½ LSB on average. This constant is removed together with the baseline $\hat y_0$.
+- The built-in offset for negative inputs is the same in both formats (≈ 0.4 % FS): a zero input gives code `0x01000` at 20 bit and `0x0100` at 16 bit.
 
 Range 7 (FSR = 350 pC), $\sigma_n$ = 1.9 fC (values also checked by Monte Carlo):
 
@@ -79,7 +84,7 @@ Range 7 (FSR = 350 pC), $\sigma_n$ = 1.9 fC (values also checked by Monte Carlo)
 | Noise-free bits log₂(FSR / 6.6σ) | 14.8 bit | 14.4 bit |
 | Minimum force 0.01 N (0.25 pC) | 750 LSB | 47 LSB |
 | Ramp 4 N/s, 50 fC per window | 150 LSB | 9.4 LSB |
-| Pedestal 157 pC (code at rest) | ≈ 472 000 | ≈ 29 500 |
+| Pedestal 157 pC (code at rest) | ≈ 476 000 | ≈ 29 700 |
 
 ![20-bit vs 16-bit output words](images/bits_16_vs_20.svg)
 
@@ -112,9 +117,10 @@ Worst case: δ ≈ 0.14 fC, so 0.14 fC / 500 µs ≈ 0.3 pC/s, or about 11 mN/s 
 
 ### Why use 16 bit, then?
 
-- Each sample fits in one 16-bit word, with no 20-bit packing in the firmware.
-- The DDC232 serial readout and the USB link carry 20 % fewer bits: 64 × 2 kSPS × 16 bit ≈ 2.0 Mbit/s instead of 2.6 Mbit/s.
-- $\sigma_n$ = 1.9 fC is the datasheet value with 50 pF at the input. With the real sensor, the cable and the 13 MΩ resistor, the analog noise is larger and the quantization penalty smaller (below 10 % if the analog noise doubles).
+- On the DDC232CK the 20-bit word has only 19 bits with no missing codes, while the 16-bit word has all 16. The last bit of the 20-bit word is not even guaranteed to be monotonic, and it is noise anyway.
+- Each sample fits in one 16-bit word (`uint16`), with no 20-bit packing in the firmware.
+- The DDC232 serial readout takes 20 % less time (the datasheet calls it *"useful in multichannel systems requiring only 16 bits of resolution"*), and the USB link carries 20 % fewer bits: 64 × 2 kSPS × 16 bit ≈ 2.0 Mbit/s instead of 2.6 Mbit/s.
+- $\sigma_n$ = 1.9 fC is the datasheet value with 50 pF at the input. With the real sensor, the cable and the 13 MΩ resistor, the analog noise is larger and the quantization penalty smaller: with 150 pF at the input (sensor + 1 m of cable) the datasheet gives 2.52 fC and the penalty drops to +17 %; with 330 pF, 3.5 fC and +9 %.
 
 > **Bottom line:** 16-bit words put the DDC232 at the edge of the rule of thumb (LSB ≈ 2.8 $\sigma_n$): about 30 % more noise per sample and 0.4 effective bits fewer. That is fine for force profiles. It starts to matter for very small or very slow events rebuilt by long sums, where the partial dither leaves a bias that the sum turns into drift.
 
