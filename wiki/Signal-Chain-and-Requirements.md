@@ -32,7 +32,7 @@ All of the circuits below keep the sensor at **virtual ground**, so the cable ca
 |---|---|---|
 | Voltage across the sensor | $Q/(C_p+C_c)$, high-passed at tens to hundreds of Hz | [Voltage Readout](Voltage-Readout) (don't) |
 | Charge amplifier | $Q/C_f$ ∝ force above $f_L$ | [Charge Amplifier](Charge-Amplifier) |
-| Transimpedance | $R\,i_s$ ∝ dF/dt | [Transimpedance Amplifier](Transimpedance-Amplifier) |
+| Transimpedance | $R\thinspace i_s$ ∝ dF/dt | [Transimpedance Amplifier](Transimpedance-Amplifier) |
 | Switched integrator | ΔQ per window. Force by summing. | [Switched Integrator and DDC232](Switched-Integrator-and-DDC232) |
 
 How to pick one: [Choosing a Readout](Choosing-a-Readout). The boards we actually build: [Interface Boards](Interface-Boards).

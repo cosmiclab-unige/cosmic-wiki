@@ -4,7 +4,7 @@
 
 | Feedback | Circuit | Output | Measures |
 |---|---|---|---|
-| $R$ | [TIA](Transimpedance-Amplifier) | $V_o = -R\,i_s$ | current, i.e. dF/dt |
+| $R$ | [TIA](Transimpedance-Amplifier) | $V_o = -R\thinspace i_s$ | current, i.e. dF/dt |
 | $C_f$ (+ $R_f$ for bias) | [Charge amplifier](Charge-Amplifier) | $V_o = -Q/C_f$ | charge, i.e. F above $f_L$ |
 | $C_f$ + reset switch | [Switched integrator](Switched-Integrator-and-DDC232) | ΔQ per window | charge per window. F by summing. |
 

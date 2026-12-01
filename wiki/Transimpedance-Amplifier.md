@@ -1,12 +1,12 @@
 # Transimpedance amplifier (TIA)
 
-> **TL;DR** — Replace $C_f$ with a resistor $R$: $V_o = -R\,i_s \propto dF/dt$. This is good for dynamic events (slip, vibration, texture, contact onset) and bad for force profiles. A TIA and a charge amplifier are **the same circuit** ($R_f \parallel C_f$). Which one you have depends on where $f_c = 1/(2\pi R_fC_f)$ sits relative to your signal band.
+> **TL;DR** — Replace $C_f$ with a resistor $R$: $V_o = -R\thinspace i_s \propto dF/dt$. This is good for dynamic events (slip, vibration, texture, contact onset) and bad for force profiles. A TIA and a charge amplifier are **the same circuit** ($R_f \parallel C_f$). Which one you have depends on where $f_c = 1/(2\pi R_fC_f)$ sits relative to your signal band.
 
 ![Transimpedance amplifier](images/transimpedance.svg)
 
 ## Principle
 
-$$V_o = -R\,i_s = -R\,|d_{33}|\,\frac{dF}{dt}$$
+$$V_o = -R\thinspace i_s = -R\thinspace |d_{33}|\thinspace \frac{dF}{dt}$$
 
 During a constant-speed loading ramp the output is a **step**. During a hold the output is **zero**, even though the sensor is pressed. For example, $\dot F$ = 4 N/s gives $i_s$ = 100 pA, which with $R$ = 1 GΩ gives 100 mV.
 
@@ -14,10 +14,10 @@ During a constant-speed loading ramp the output is a **step**. During a hold the
 
 With feedback $Z_f = R_f \parallel 1/(sC_f) = R_f/(1+s\tau_f)$ and $V_o = -Z_f I_s$, $I_s = sQ$:
 
-$$V_o = \underbrace{-\frac{Q}{C_f}\cdot\frac{s\tau_f}{1+s\tau_f}}_{\text{charge, high-passed}} = \underbrace{-R_f\,I_s\cdot\frac{1}{1+s\tau_f}}_{\text{current, low-passed}}$$
+$$V_o = \underbrace{-\frac{Q}{C_f}\cdot\frac{s\tau_f}{1+s\tau_f}}_{\text{charge, high-passed}} = \underbrace{-R_f\thinspace I_s\cdot\frac{1}{1+s\tau_f}}_{\text{current, low-passed}}$$
 
 - **Signal above $f_c$**: the capacitor dominates, $V_o \approx -Q/C_f$, and the circuit is a **charge amplifier**.
-- **Signal below $f_c$**: the resistor dominates, $V_o \approx -R_f\,i_s$, and the circuit is a **TIA**.
+- **Signal below $f_c$**: the resistor dominates, $V_o \approx -R_f\thinspace i_s$, and the circuit is a **TIA**.
 
 ![Feedback impedance](images/feedback_impedance.svg)
 

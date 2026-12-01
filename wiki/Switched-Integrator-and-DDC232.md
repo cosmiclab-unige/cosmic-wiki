@@ -13,7 +13,7 @@ Three switches are involved: $S_{INT}$ (sensor → integrator), $S_{RESET}$ (cle
 3. **Hold**.
 4. **Convert** with the ΔΣ modulator.
 
-$$\Delta V_k = -\frac{1}{C_f}\int_{t_{k-1}}^{t_k} i_s\,dt = -\frac{\Delta Q_k}{C_f}$$
+$$\Delta V_k = -\frac{1}{C_f}\int_{t_{k-1}}^{t_k} i_s\thinspace dt = -\frac{\Delta Q_k}{C_f}$$
 
 ## DDC232 key facts (datasheet SBAS331D)
 
@@ -44,7 +44,7 @@ Each input has integrators **A and B**. On every edge of `CONV` (driven by the M
 
 ## What a sample contains
 
-$$y_k \propto \Delta Q_k = Q(t_k) - Q(t_{k-1}) = t_{int}\,\bar i_{s,k}$$
+$$y_k \propto \Delta Q_k = Q(t_k) - Q(t_{k-1}) = t_{int}\thinspace \bar i_{s,k}$$
 
 Each sample is the **average current** in the window (∝ $\dot F$). To get the charge profile (∝ force), integrate digitally:
 

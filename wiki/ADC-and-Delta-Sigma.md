@@ -4,10 +4,10 @@
 
 ## What an ADC does
 
-- **Sampling** at $f_s$. Nyquist requires $f_s > 2f_{max}$. Otherwise you get aliasing, so add an anti-aliasing filter.
+- **Sampling** at $f_s$. Nyquist requires $f_s \gt 2f_{max}$. Otherwise you get aliasing, so add an anti-aliasing filter.
 - **Quantization** on $2^N$ levels, LSB = FS/2ᴺ. The quantization noise is $\sigma_q^2 = \text{LSB}^2/12$.
 
-$$SNR_{ideal} = 6.02\,N + 1.76\ \text{dB},\qquad \text{ENOB} = \frac{SINAD - 1.76}{6.02}$$
+$$SNR_{ideal} = 6.02\thinspace N + 1.76\ \text{dB},\qquad \text{ENOB} = \frac{SINAD - 1.76}{6.02}$$
 
 | Architecture | Resolution | Speed | Idea |
 |---|---|---|---|
@@ -38,7 +38,7 @@ $$Y(z) = X(z) + (1 - z^{-1})E(z),\qquad |NTF(f)| = 2\left|\sin\frac{\pi f}{f_{mo
 
 The quantization noise is pushed to high frequencies:
 
-$$\sigma_{q,\text{in-band}}^2 \approx \sigma_q^2\,\frac{\pi^2}{3\,OSR^3}$$
+$$\sigma_{q,\text{in-band}}^2 \approx \sigma_q^2\thinspace \frac{\pi^2}{3\thinspace OSR^3}$$
 
 That is +9 dB per OSR doubling for first order, and +15 dB for second order.
 

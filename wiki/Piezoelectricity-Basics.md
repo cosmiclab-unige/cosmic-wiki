@@ -1,6 +1,6 @@
 # Piezoelectricity basics
 
-> **TL;DR** — A poled PVDF film compressed along its thickness produces a charge proportional to the normal stress, $Q = A\,d_{33}\,\bar T_3$. Ideally $Q = |d_{33}|\,F$ (about 25 pC/N for our sensors). A piezoelectric sensor measures **changes** of force, not static force.
+> **TL;DR** — A poled PVDF film compressed along its thickness produces a charge proportional to the normal stress, $Q = A\thinspace d_{33}\thinspace \bar T_3$. Ideally $Q = |d_{33}|\thinspace F$ (about 25 pC/N for our sensors). A piezoelectric sensor measures **changes** of force, not static force.
 
 ## Axes and poling
 
@@ -10,7 +10,7 @@ During fabrication the film is **poled**: a strong electric field aligns its mol
 
 When the film is compressed along axis 3 (**thickness mode**):
 
-$$D_3 = d_{33}\,T_3$$
+$$D_3 = d_{33}\thinspace T_3$$
 
 | Symbol | Meaning | Unit |
 |---|---|---|
@@ -24,11 +24,11 @@ In general $D_3 = d_{31}T_1 + d_{32}T_2 + d_{33}T_3$. On our e-skin, FEM shows t
 
 Integrating $D_3$ over the electrode gives the charge:
 
-$$Q = \pi r_T^2\, d_{33}\,\bar T_3$$
+$$Q = \pi r_T^2\thinspace d_{33}\thinspace \bar T_3$$
 
-where $\bar T_3$ is the normal stress **averaged over the taxel**. If the whole compressive force $F>0$ reaches the electrode uniformly, then $\bar T_3 = -F/A$ and
+where $\bar T_3$ is the normal stress **averaged over the taxel**. If the whole compressive force $F \gt 0$ reaches the electrode uniformly, then $\bar T_3 = -F/A$ and
 
-$$Q = -d_{33}F = |d_{33}|\,F \quad\text{(ideal case)}.$$
+$$Q = -d_{33}F = |d_{33}|\thinspace F \quad\text{(ideal case)}.$$
 
 On the real skin a protective elastomer layer spreads the force, so only a fraction $\kappa \le 1$ of it reaches the taxel. See [Contact Mechanics Model](Contact-Mechanics-Model).
 

@@ -43,6 +43,15 @@
 
 - English, short sentences, units in SI with a space (`25 pC/N`, `500 µs`).
 - Math: `$inline$` and `$$display$$` (GitHub renders LaTeX).
+- **The wiki's Markdown parser runs before the math renderer**, so a few LaTeX sequences get mangled. Inside equations, use:
+
+  | Don't write | Write instead | Why |
+  |---|---|---|
+  | `\,` (thin space) | `\thinspace` | `\,` becomes a comma |
+  | `\!` | `\negthinspace` | `\!` becomes `!` |
+  | `>` / `<` | `\gt` / `\lt` | rendered as `&gt;` |
+  | `x^*` | `x^{\ast}` | `*` pairs become italics |
+  | `\_` | avoid (e.g. `V_{REF,CURR}`) | `\_` becomes `_` |
 - Diagrams: Mermaid code blocks (` ```mermaid `).
 - Use the same symbols as [Glossary and Notation](Glossary-and-Notation).
 - Mark private repos with 🔒, and values to verify with ⚠️.
