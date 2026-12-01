@@ -17,17 +17,21 @@ $$\Delta V_k = -\frac{1}{C_f}\int_{t_{k-1}}^{t_k} i_s\thinspace dt = -\frac{\Del
 
 ## DDC232 key facts (datasheet SBAS331D)
 
+The DDC232 comes in two grades: the **DDC232C** (low power) and the **DDC232CK** (higher speed). The 16MV1 board uses the **DDC232CK**, and the values below are its typical values.
+
 | Parameter | Value |
 |---|---|
 | Channels | 32, each with a **dual switched integrator** |
-| Resolution | 20 bit (19 bit no missing codes, CK grade). A 16-bit output is also available. |
+| Resolution | 20-bit word (19 bit no missing codes); 16 bit no missing codes with 16-bit words. **16-bit words are the format we use in the lab** (see [16MV1 Board](16MV1-Board#in-the-lab-16-bit-instead-of-20-bit-words)). |
 | Full-scale range | 12.5–350 pC, 8 ranges, common to all channels |
 | Negative full scale | only −0.4 % of the positive one (practically **unipolar**) |
-| $t_{int}$ (continuous mode) | 160 µs (CK) / 320 µs (C) … 1 s |
-| Data rate | up to ≈ 6 kSPS (CK) |
-| Noise | 5.3 ppm of FSR rms with 50 pF at the input |
+| $t_{int}$ (continuous mode) | 160 µs … 1 s (DDC232C: from 320 µs) |
+| Data rate | up to 6.2 kSPS |
+| Noise | 5.3 ppm of FSR rms (7 ppm max), range 7, 50 pF at the input, $t_{int}$ = 166 µs. Depends on the input capacitance: see below. |
 | Non-linearity | ±0.025 % of reading ±1 ppm FSR |
-| Power | 7 mW / channel |
+| Power | 290 mW per chip, ≈ 10 mW per channel (DDC232C: 7 mW) |
+| Supplies | AVDD = 5 V ± 2 % (4.9–5.1 V), DVDD = 2.7–3.6 V |
+| Zero-input code | 4096 (`0x01000`) at 20 bit, `0x0100` at 16 bit: a built-in offset of ≈ 0.4 % FS that makes room for the negative range (datasheet Table 12) |
 
 | Range | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 |---|---|---|---|---|---|---|---|---|
@@ -35,6 +39,17 @@ $$\Delta V_k = -\frac{1}{C_f}\int_{t_{k-1}}^{t_k} i_s\thinspace dt = -\frac{\Del
 | FSR [pC] | 12.5 | 50 | 100 | 150 | 200 | 250 | 300 | 350 |
 
 FSR ≈ $C_f$ · 4 V.
+
+**Noise vs input capacitance** (range 7, datasheet Table 2):
+
+| Input capacitance | rms noise |
+|---|---|
+| nothing connected | 1.68 fC |
+| 47 pF | 1.93 fC |
+| 150 pF (≈ sensor + 1 m of cable) | 2.52 fC |
+| 330 pF | 3.5 fC |
+
+The noise in fC depends little on the range (it is set mostly by the input capacitance): with range 2 (100 pC) and 47 pF it is 0.98 fC, i.e. 9.8 ppm of FSR, not 5.3.
 
 ## Dual integrator ("ping-pong")
 
@@ -50,7 +65,7 @@ Each sample is the **average current** in the window (∝ $\dot F$). To get the 
 
 $$\hat Q(t_n) = \sum_{k\le n}\left(y_k - \hat y_0\right)$$
 
-where $\hat y_0$ is the **baseline** (mean code at rest). Convert codes to coulombs with FSR/2²⁰.
+where $\hat y_0$ is the **baseline** (mean code at rest). Convert codes to coulombs with FSR/2²⁰ (FSR/2¹⁶ with the 16-bit words used in the lab).
 
 **Worked example.** With $\dot F$ = 4 N/s and $t_{int}$ = 500 µs, each window collects 25 pC/N × 4 N/s × 500 µs = **50 fC**. A 0.5 s ramp is 1000 windows, which sums to **50 pC** = the charge of 2 N. Each sample is small (fC); the sum is large (pC).
 
@@ -86,7 +101,7 @@ $t_{int}$ is **not** a $\tau_f$: the sum is the same for any window length. It s
 | Pedestal | $Q_{off} = I_{off}t_{int}$ must fit in the FSR (see [16MV1 Board](16MV1-Board)) |
 | Reconstruction noise | $\sigma_n\sqrt{T/t_{int}}$. Over 1 s: 85 fC at 500 µs, 19 fC at 10 ms. |
 | Drift | baseline error δ gives δ/$t_{int}$ per second |
-| Data rate | 64 ch × 2 kSPS × 20 bit ≈ 2.6 Mbit/s |
+| Data rate | 64 ch × 2 kSPS × 20 bit ≈ 2.6 Mbit/s (≈ 2.0 Mbit/s with the 16-bit words used in the lab) |
 
 ![t_int choice](images/tint_choice.svg)
 

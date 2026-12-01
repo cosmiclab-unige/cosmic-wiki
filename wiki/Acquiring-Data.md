@@ -31,7 +31,9 @@ At boot the firmware checks the DDC test pattern and sends `OK\r\n`.
 3C 3E 00 | n_channels (uint8) | timestamp_us (uint32) | sample[0..n-1] (int16, byte-swapped)
 ```
 
-> ⚠️ To check on your board: the actual frame rate (the public org profile says **2 kSa/s, 16 bit**), the DDC range and integration time encoded in the config word, and whether 16-bit output is used (the [16MV1 Board](16MV1-Board) analysis assumes 20 bit). At 3 Mbaud a full 64-channel packet caps the rate at ≈ 2.2 kHz. Frames are skipped while the UART is busy.
+> **Samples are 16-bit words**: the DDC232 runs in 16-bit output mode in the lab. See [16MV1 Board](16MV1-Board#in-the-lab-16-bit-instead-of-20-bit-words) for what this costs in noise and resolution (≈ 0.4 effective bits).
+
+> ⚠️ To check on your board: the actual frame rate (the public org profile says **2 kSa/s, 16 bit**), and the DDC range and integration time encoded in the config word. At 3 Mbaud a full 64-channel packet caps the rate at ≈ 2.2 kHz. Frames are skipped while the UART is busy.
 
 ## Host software
 
