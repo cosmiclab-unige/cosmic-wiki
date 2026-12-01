@@ -8,14 +8,14 @@
 
 ```mermaid
 flowchart LR
-  S[PVDF taxels<br/>FH12 flat cable] --> D1[DDC232 #1<br/>32 ch]
-  S --> D2[DDC232 #2<br/>32 ch]
-  REF[REF3040 4.096 V] --> RC[RC filter] --> BUF[OPA2350 buffer] --> D1 & D2
-  BUF --> OFF[13 MΩ per input<br/>offset current]
+  S["PVDF taxels<br/>FH12 flat cable"] --> D1["DDC232 #1<br/>32 ch"]
+  S --> D2["DDC232 #2<br/>32 ch"]
+  REF["REF3040 4.096 V"] --> RC["RC filter"] --> BUF["OPA2350 buffer"] --> D1 & D2
+  BUF --> OFF["13 MΩ per input<br/>offset current"]
   OFF --> D1 & D2
-  MCU[STM32H7<br/>CLK, CONV, range] --> D1 & D2
+  MCU["STM32H7<br/>CLK, CONV, range"] --> D1 & D2
   D1 & D2 -- DVALID / DCLK / DOUT --> MCU
-  MCU --> USB[FT232H USB] --> PC[Host PC]
+  MCU --> USB["FT232H USB"] --> PC["Host PC"]
 ```
 
 ## Offset current: reading bipolar signals

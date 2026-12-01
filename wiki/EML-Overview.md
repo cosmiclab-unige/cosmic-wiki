@@ -13,9 +13,9 @@
 
 ```mermaid
 flowchart LR
-  A[Acquisition<br/>gamma / Odino] --> B[Preprocessing<br/>baseline, summation, filtering]
-  B --> C[Windowing<br/>features] --> D[Model training<br/>PyTorch / Keras]
-  D --> E[Quantisation<br/>export] --> F[Deployment<br/>MCU / FPGA]
+  A["Acquisition<br/>gamma / Odino"] --> B["Preprocessing<br/>baseline, summation, filtering"]
+  B --> C["Windowing<br/>features"] --> D["Model training<br/>PyTorch / Keras"]
+  D --> E["Quantisation<br/>export"] --> F["Deployment<br/>MCU / FPGA"]
 ```
 
 ## Pages
