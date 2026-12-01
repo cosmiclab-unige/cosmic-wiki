@@ -41,3 +41,11 @@
 
 - *TODO:* film thickness and $C_p$ of the current sensor generation.
 - *TODO:* has the process changed since 2020 (substrate size, electrode material, cover)?
+
+<!-- nav:start -->
+
+<sub>📍 Publications · page 2 of 2</sub>
+
+⬅️ **Previous:** [Lab Publications](Lab-Publications)
+
+<!-- nav:end -->

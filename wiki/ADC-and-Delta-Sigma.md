@@ -56,5 +56,13 @@ The switched integrator does current → charge → voltage, and the ΔΣ does v
 
 R. Schreier, G. C. Temes, *Understanding Delta-Sigma Data Converters*, IEEE Press / Wiley, 2005.
 
+<!-- nav:start -->
+
+<sub>📍 Interface Electronics · page 6 of 10</sub>
+
+⬅️ **Previous:** [Switched Integrator and DDC232](Switched-Integrator-and-DDC232) &nbsp;·&nbsp; **Next:** [Choosing a Readout](Choosing-a-Readout) ➡️
+
+<!-- nav:end -->
+
 ---
 **Sources:** Lecture handout, Sec. 6

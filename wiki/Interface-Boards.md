@@ -52,5 +52,13 @@ The input-referred noise grows with the total input capacitance, $q_n \approx e_
 - 🔒 `Multiplexer-design`: an **I²C** multiplexer (TCA9548A) board used for multi-IMU setups. It is *not* an analog front-end mux.
 - 🔒 `interface-electronics-pcb`: README only.
 
+<!-- nav:start -->
+
+<sub>📍 Interface Electronics · page 8 of 10</sub>
+
+⬅️ **Previous:** [Choosing a Readout](Choosing-a-Readout) &nbsp;·&nbsp; **Next:** [16MV1 Board](16MV1-Board) ➡️
+
+<!-- nav:end -->
+
 ---
 **Sources:** gamma-interface (BOMs, schematics, firmware), modular-interface README, org members profile. *Last surveyed 2026-12-01.*

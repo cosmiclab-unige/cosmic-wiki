@@ -10,3 +10,11 @@
 | CRNN for texture (Keras → hls4ml) | [sie2024-FPGA-CRNN](https://github.com/cosmiclab-unige/sie2024-FPGA-CRNN) |
 | Hardware-aware NAS for 1D-CNNs (Flash/RAM constraints) | [hardware-aware-nas-imu](https://github.com/cosmiclab-unige/hardware-aware-nas-imu), 🔒 `Hardware-Aware-NAS` |
 | Glove object recognition (1D-CNN) | 🔒 `icecs-2024-multisensory-glove` |
+
+<!-- nav:start -->
+
+<sub>📍 Embedded Machine Learning · page 4 of 5</sub>
+
+⬅️ **Previous:** [Signal Processing and Features](Signal-Processing-and-Features) &nbsp;·&nbsp; **Next:** [Deployment on MCU and FPGA](Deployment-on-MCU-and-FPGA) ➡️
+
+<!-- nav:end -->

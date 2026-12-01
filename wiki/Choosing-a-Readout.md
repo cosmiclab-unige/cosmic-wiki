@@ -38,5 +38,13 @@ Artificial skin with tens or hundreds of taxels (for example the 64-channel [16M
 
 > A static force cannot be measured by any of these readouts. Use a resistive or capacitive sensor for static loads.
 
+<!-- nav:start -->
+
+<sub>📍 Interface Electronics · page 7 of 10</sub>
+
+⬅️ **Previous:** [ADC and Delta-Sigma](ADC-and-Delta-Sigma) &nbsp;·&nbsp; **Next:** [Interface Boards](Interface-Boards) ➡️
+
+<!-- nav:end -->
+
 ---
 **Sources:** Lecture handout, Sec. 3.7 and 5

@@ -35,3 +35,11 @@
 - Meeting notes go in 🔒 `Meetings`.
 - Publish datasets on **Zenodo** and list them in [Datasets](Datasets).
 - When you learn something the hard way, **add it to this wiki** ([Contributing](Contributing)).
+
+<!-- nav:start -->
+
+<sub>📍 Getting Started · page 1 of 4</sub>
+
+**Next:** [Lab Equipment](Lab-Equipment) ➡️
+
+<!-- nav:end -->

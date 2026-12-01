@@ -37,5 +37,13 @@ All of the circuits below keep the sensor at **virtual ground**, so the cable ca
 
 How to pick one: [Choosing a Readout](Choosing-a-Readout). The boards we actually build: [Interface Boards](Interface-Boards).
 
+<!-- nav:start -->
+
+<sub>📍 Interface Electronics · page 1 of 10</sub>
+
+⬅️ **Previous section (PVDF Tactile Sensing):** [Elastomer Encapsulation](Elastomer-Encapsulation) &nbsp;·&nbsp; **Next:** [Voltage Readout](Voltage-Readout) ➡️
+
+<!-- nav:end -->
+
 ---
 **Sources:** Lecture handout, Sec. 1.3

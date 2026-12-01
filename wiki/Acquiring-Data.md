@@ -62,5 +62,13 @@ The DDC samples are charge **per window** (∝ dF/dt). Subtract the baseline at 
 
 The 2026-11 restructure removed some variants from `main`. They are still in the `gamma-interface` git history: 64-channel read, IMU, PVDF + IMU, DDC config sender, dummy UART data, and a Qt GUI.
 
+<!-- nav:start -->
+
+<sub>📍 Interface Electronics · page 10 of 10</sub>
+
+⬅️ **Previous:** [16MV1 Board](16MV1-Board) &nbsp;·&nbsp; **Next section (Embedded Machine Learning):** [EML Overview](EML-Overview) ➡️
+
+<!-- nav:end -->
+
 ---
 **Sources:** gamma-interface firmware and C++ code, Labview repo README. *Last surveyed 2026-12-01.*

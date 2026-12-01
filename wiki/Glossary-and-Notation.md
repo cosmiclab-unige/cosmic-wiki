@@ -65,5 +65,13 @@ Subscript "3" refers to the poling axis of the film, normal to its surface.
 | $I_{off}$, $Q_{off}$ | offset current, and its charge per window |
 | $\sigma_n$ | rms noise charge per sample |
 
+<!-- nav:start -->
+
+<sub>📍 Getting Started · page 3 of 4</sub>
+
+⬅️ **Previous:** [Lab Equipment](Lab-Equipment) &nbsp;·&nbsp; **Next:** [Reading List](Reading-List) ➡️
+
+<!-- nav:end -->
+
 ---
 **Sources:** Lecture handout, Notation

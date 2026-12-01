@@ -11,6 +11,8 @@ We build **flexible piezoelectric skins**, the **electronics that read them**, a
 3. [Glossary and Notation](Glossary-and-Notation): symbols used across the wiki.
 4. [Reading List](Reading-List): what to read first.
 
+Every page ends with **Previous / Next** links, so you can read the whole wiki in order. **[Start reading: Onboarding Checklist](Onboarding-Checklist) ➡️**
+
 ## Sections
 
 | Section | What you'll find |

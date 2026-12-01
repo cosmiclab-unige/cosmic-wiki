@@ -27,5 +27,13 @@
 - Does it decrease with preload?
 - Are outliers clustered at a sheet position (fabrication defect) rather than random?
 
+<!-- nav:start -->
+
+<sub>📍 Experimental Setups · page 2 of 2</sub>
+
+⬅️ **Previous:** [Indentation Tests](Indentation-Tests) &nbsp;·&nbsp; **Next section (Publications):** [Lab Publications](Lab-Publications) ➡️
+
+<!-- nav:end -->
+
 ---
 **Sources:** [Fares et al., Sensors 2020](https://doi.org/10.3390/s20041160)

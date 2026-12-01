@@ -39,5 +39,13 @@ The dynamic range is ≥ 1000:1 (60 dB) plus noise margin, and the signals are *
 - [Voltage Readout](Voltage-Readout): what happens if you just measure the voltage.
 - [Signal Chain and Requirements](Signal-Chain-and-Requirements)
 
+<!-- nav:start -->
+
+<sub>📍 PVDF Tactile Sensing · page 4 of 7</sub>
+
+⬅️ **Previous:** [Screen-Printed E-Skin](Screen-Printed-E-Skin) &nbsp;·&nbsp; **Next:** [Contact Mechanics Model](Contact-Mechanics-Model) ➡️
+
+<!-- nav:end -->
+
 ---
 **Sources:** Lecture handout, Sec. 1.2–1.3

@@ -47,5 +47,13 @@ Inspected with a flatbed scanner (Epson Perfection V800) and optical microscopes
 - Elastomer pouring and encapsulation: see [Elastomer Encapsulation](Elastomer-Encapsulation).
 - Flat-cable adapters from the patch to the interface board: 🔒 `flat-connectors-pcbs` (see [Interface Boards](Interface-Boards)).
 
+<!-- nav:start -->
+
+<sub>📍 PVDF Tactile Sensing · page 3 of 7</sub>
+
+⬅️ **Previous:** [PVDF Materials](PVDF-Materials) &nbsp;·&nbsp; **Next:** [Sensor Electrical Model](Sensor-Electrical-Model) ➡️
+
+<!-- nav:end -->
+
 ---
 **Sources:** [Fares et al., Sensors 2020](https://doi.org/10.3390/s20041160), Sec. 2.1, 3.1, 4

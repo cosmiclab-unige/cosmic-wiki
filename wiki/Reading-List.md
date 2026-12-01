@@ -17,3 +17,11 @@
 ## Lab publications
 
 See [Lab Publications](Lab-Publications).
+
+<!-- nav:start -->
+
+<sub>📍 Getting Started · page 4 of 4</sub>
+
+⬅️ **Previous:** [Glossary and Notation](Glossary-and-Notation) &nbsp;·&nbsp; **Next section (PVDF Tactile Sensing):** [Piezoelectricity Basics](Piezoelectricity-Basics) ➡️
+
+<!-- nav:end -->

@@ -33,5 +33,13 @@ Use a [Charge Amplifier](Charge-Amplifier). The same step read by a charge ampli
 
 ![Voltage vs charge](images/voltage_vs_charge.svg)
 
+<!-- nav:start -->
+
+<sub>📍 Interface Electronics · page 2 of 10</sub>
+
+⬅️ **Previous:** [Signal Chain and Requirements](Signal-Chain-and-Requirements) &nbsp;·&nbsp; **Next:** [Charge Amplifier](Charge-Amplifier) ➡️
+
+<!-- nav:end -->
+
 ---
 **Sources:** Lecture handout, Sec. 2

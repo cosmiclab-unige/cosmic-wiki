@@ -29,3 +29,11 @@
 ## How to add a paper
 
 Include: full citation, DOI, code repo, dataset DOI, and a one-line summary. If the paper is a key reference, also add a `Paper-Notes-<Author>-<Year>` page modelled on [Paper Notes: Fares 2020](Paper-Notes-Fares-2020).
+
+<!-- nav:start -->
+
+<sub>📍 Publications · page 1 of 2</sub>
+
+⬅️ **Previous section (Experimental Setups):** [d33 Measurement Protocol](d33-Measurement-Protocol) &nbsp;·&nbsp; **Next:** [Paper Notes: Fares 2020](Paper-Notes-Fares-2020) ➡️
+
+<!-- nav:end -->
