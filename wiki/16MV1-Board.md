@@ -58,9 +58,65 @@ The bottleneck is **front-end noise, offset stability and input parasitic capaci
 - The last 2–3 bits are noise. Effective resolution ≈ 17.5 bit rms; noise-free ≈ 14.8 bit.
 - Quantization adds only LSB/√12 ≈ 0.1 fC.
 - The noise acts as **dither**: averaging N samples improves resolution below 1 LSB.
-- With 16-bit words the LSB (5.3 fC) would exceed the noise, and the total noise would be ≈ 30 % worse.
 
 > **Rule of thumb:** choose an LSB a few times smaller than the analog noise. Beyond that, extra bits only cost data rate.
+
+## In the lab: 16-bit instead of 20-bit words
+
+**We collect data with the DDC232 in 16-bit output mode.** The integrator, the ΔΣ modulator and the digital filter are unchanged: the chip simply drops the 4 least significant bits of the 20-bit result. So the analog noise $\sigma_n$, the full scale, the pedestal and the bandwidth do **not** change. Only the quantization step changes, and with it the quantization noise added on top of $\sigma_n$. (Truncation vs rounding only shifts the output by at most ½ LSB, which is removed with the baseline $\hat y_0$.)
+
+Range 7 (FSR = 350 pC), $\sigma_n$ = 1.9 fC (values also checked by Monte Carlo):
+
+| Quantity | 20 bit | 16 bit |
+|---|---|---|
+| LSB = FSR / 2^N | 0.33 fC | 5.34 fC |
+| Quantization noise LSB/√12 | 0.10 fC | 1.54 fC |
+| Total noise $\sigma = \sqrt{\sigma_n^2 + \text{LSB}^2/12}$ | 1.90 fC | 2.45 fC (+29 %) |
+| $\sigma_n$ in LSB | 5.7 | 0.36 |
+| Force resolution per sample (κ = 1) | 75 µN | 98 µN |
+| Effective resolution log₂(FSR/σ) | 17.5 bit | 17.1 bit |
+| ENOB = log₂(FSR / (σ√12)) | 15.7 bit | 15.3 bit |
+| Noise-free bits log₂(FSR / 6.6σ) | 14.8 bit | 14.4 bit |
+| Minimum force 0.01 N (0.25 pC) | 750 LSB | 47 LSB |
+| Ramp 4 N/s, 50 fC per window | 150 LSB | 9.4 LSB |
+| Pedestal 157 pC (code at rest) | ≈ 472 000 | ≈ 29 500 |
+
+![20-bit vs 16-bit output words](images/bits_16_vs_20.svg)
+
+*Left: baseline-subtracted samples, sensor at rest and then a 4 N/s ramp (50 fC per window). At 16 bit the samples fall on a few levels 5.3 fC apart. Right: rms error of the average of M samples of a constant input. At 16 bit averaging stops at ≈ 0.1 fC.*
+
+### Effective number of bits
+
+Don't confuse the two figures of merit in the table:
+
+- **Effective resolution** log₂(FSR/σ) is what TI uses in its datasheets.
+- **ENOB** compares the measured noise with an ideal converter, whose noise is LSB/√12. An ideal N-bit ADC therefore has ENOB = N exactly.
+
+They differ by the constant log₂√12 ≈ 1.8 bit, which is why the "effective resolution" (17.5 bit) can exceed 16 bit. In ENOB terms the DDC232 in 20-bit mode is a ≈ 15.7-bit converter: its last 4 bits are already analog noise. **Dropping them costs ≈ 0.4 bit, not 4 bit.**
+
+### The noise is only a partial dither
+
+The signals of interest are still many LSB: the minimum force is 47 LSB and the pedestal is about half of the 2¹⁶ codes. But a 4 N/s ramp gives only ≈ 9 LSB per window (150 at 20 bit). At rest, most samples give the same code, and only occasionally the one above or below.
+
+At 16 bit $\sigma_n$ ≈ 0.36 LSB, so the quantization error is no longer uncorrelated with the input. The mean of many samples is pulled towards the nearest code. For Gaussian noise and rounding, the bias of the mean is approximately
+
+$$b(x) \approx \frac{\text{LSB}}{\pi} e^{-2\pi^2\sigma_n^2/\text{LSB}^2} \sin\left(\frac{2\pi x}{\text{LSB}}\right)$$
+
+with a maximum of ≈ 0.027 LSB ≈ 0.14 fC for $\sigma_n$ = 0.36 LSB. Only the first harmonic is kept, which is enough for $\sigma_n$ ≳ 0.3 LSB. Averaging M samples of a constant input therefore improves as $\sigma/\sqrt{M}$ only down to this floor, reached at M ≈ 300. At 20 bit the floor is $e^{-2\pi^2 \cdot 5.7^2}$ times smaller, so in practice it does not exist.
+
+### Consequence for the rebuild by summation
+
+The baseline $\hat y_0$ is estimated by averaging samples at rest, so it carries the bias $b$ of the rest level. If the level shifts slightly after an event (leakage drift, temperature), the bias changes too. The difference δ is summed at every window and becomes a drift δ/$t_{int}$ (see [Switched Integrator and DDC232](Switched-Integrator-and-DDC232#choosing-t_int)).
+
+Worst case: δ ≈ 0.14 fC, so 0.14 fC / 500 µs ≈ 0.3 pC/s, or about 11 mN/s with 25 pC/N. That is the same as a 0.3 pA change in the offset current, so in practice it is usually hidden by the drift of the pedestal itself.
+
+### Why use 16 bit, then?
+
+- Each sample fits in one 16-bit word, with no 20-bit packing in the firmware.
+- The DDC232 serial readout and the USB link carry 20 % fewer bits: 64 × 2 kSPS × 16 bit ≈ 2.0 Mbit/s instead of 2.6 Mbit/s.
+- $\sigma_n$ = 1.9 fC is the datasheet value with 50 pF at the input. With the real sensor, the cable and the 13 MΩ resistor, the analog noise is larger and the quantization penalty smaller (below 10 % if the analog noise doubles).
+
+> **Bottom line:** 16-bit words put the DDC232 at the edge of the rule of thumb (LSB ≈ 2.8 $\sigma_n$): about 30 % more noise per sample and 0.4 effective bits fewer. That is fine for force profiles. It starts to matter for very small or very slow events rebuilt by long sums, where the partial dither leaves a bias that the sum turns into drift.
 
 <!-- nav:start -->
 
@@ -71,4 +127,4 @@ The bottleneck is **front-end noise, offset stability and input parasitic capaci
 <!-- nav:end -->
 
 ---
-**Sources:** Lecture handout, Sec. 4.6–4.10 · 16MV1 schematic v1.4 (internal)
+**Sources:** Lecture handout, Sec. 4.6–4.10 and "In the lab: 16-bit instead of 20-bit words" · 16MV1 schematic v1.4 (internal)

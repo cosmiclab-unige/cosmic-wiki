@@ -20,7 +20,7 @@ $$\Delta V_k = -\frac{1}{C_f}\int_{t_{k-1}}^{t_k} i_s\thinspace dt = -\frac{\Del
 | Parameter | Value |
 |---|---|
 | Channels | 32, each with a **dual switched integrator** |
-| Resolution | 20 bit (19 bit no missing codes, CK grade). A 16-bit output is also available. |
+| Resolution | 20 bit (19 bit no missing codes, CK grade). A 16-bit output is also available, and **it is the format we use in the lab** (see [16MV1 Board](16MV1-Board#in-the-lab-16-bit-instead-of-20-bit-words)). |
 | Full-scale range | 12.5–350 pC, 8 ranges, common to all channels |
 | Negative full scale | only −0.4 % of the positive one (practically **unipolar**) |
 | $t_{int}$ (continuous mode) | 160 µs (CK) / 320 µs (C) … 1 s |
@@ -86,7 +86,7 @@ $t_{int}$ is **not** a $\tau_f$: the sum is the same for any window length. It s
 | Pedestal | $Q_{off} = I_{off}t_{int}$ must fit in the FSR (see [16MV1 Board](16MV1-Board)) |
 | Reconstruction noise | $\sigma_n\sqrt{T/t_{int}}$. Over 1 s: 85 fC at 500 µs, 19 fC at 10 ms. |
 | Drift | baseline error δ gives δ/$t_{int}$ per second |
-| Data rate | 64 ch × 2 kSPS × 20 bit ≈ 2.6 Mbit/s |
+| Data rate | 64 ch × 2 kSPS × 20 bit ≈ 2.6 Mbit/s (≈ 2.0 Mbit/s with the 16-bit words used in the lab) |
 
 ![t_int choice](images/tint_choice.svg)
 
