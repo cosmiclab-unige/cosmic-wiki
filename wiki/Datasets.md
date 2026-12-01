@@ -10,7 +10,7 @@
 | D_Objects | | | | [Zenodo 20843033](https://zenodo.org/records/20843033) |
 | Hardness (cube/cylinder) | PVDF | | hardness classification | [10.5281/zenodo.23925535](https://doi.org/10.5281/zenodo.23925535) |
 | Multisensory glove | 5 FSR + 5 IMU | | 28-object recognition | [10.5281/zenodo.18783222](https://doi.org/10.5281/zenodo.18783222) |
-| D_BioTac (external) | BioTac, 19 ch | | | see Tactile-Datasets |
+| D_BioTac (external) | BioTac, 19 ch | | | [clear-nus/TactileLearning](https://github.com/clear-nus/TactileLearning) |
 
 *TODO (lab):* fill in the table. For each dataset, document the file format, channel order, units (codes or pC), baseline handling, and the acquisition setup ([Indentation Tests](Indentation-Tests)).
 
