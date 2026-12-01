@@ -20,9 +20,9 @@ flowchart LR
 
 ## Offset current: reading bipolar signals
 
-The DDC232 accepts practically only one sign of charge. Each input is tied through **13 MΩ** to $V_{REF\_CURR}$ (the OPA2350-buffered REF3040). Because the input is a virtual ground:
+The DDC232 accepts practically only one sign of charge. Each input is tied through **13 MΩ** to $V_{REF,CURR}$ (the OPA2350-buffered REF3040). Because the input is a virtual ground:
 
-$$I_{off} = \frac{4.096\ \text{V}}{13\ \text{M}\Omega} \approx 315\ \text{nA},\qquad Q_{off} = I_{off}\,t_{int} \approx 157\ \text{pC at } t_{int} = 500\ \mu\text{s}$$
+$$I_{off} = \frac{4.096\ \text{V}}{13\ \text{M}\Omega} \approx 315\ \text{nA},\qquad Q_{off} = I_{off}\thinspace t_{int} \approx 157\ \text{pC at } t_{int} = 500\ \mu\text{s}$$
 
 ![Offset injection](images/offset_16mv1.svg)
 
@@ -31,7 +31,7 @@ With **range 7** (350 pC), the pedestal sits at ≈ 45 % of full scale. The rest
 Notes:
 
 - The resistor does **not** discharge the sensor (virtual ground). It only adds a known current.
-- The offset depends on $V_{REF\_CURR}$, the resistor tolerance and temperature. **Always estimate the baseline at rest.**
+- The offset depends on $V_{REF,CURR}$, the resistor tolerance and temperature. **Always estimate the baseline at rest.**
 - The 13 MΩ resistor adds ≈ 36 fA/√Hz of thermal current noise.
 - Pedestal constraint: $Q_{off}$ < FSR gives $t_{int}$ < 1.1 ms (range 7). In practice use about half of that.
 

@@ -1,12 +1,12 @@
 # Contact mechanics model
 
-> **TL;DR** — With an elastomer cover on top of the taxel, only a fraction $\kappa \le 1$ of the applied force reaches the sensor: $Q = -d_{33}\,\kappa\,F$. $\kappa$ depends on the taxel radius, the cover thickness and the contact radius, which grows with force. To extract $d_{33}$ from a measurement you must invert this model.
+> **TL;DR** — With an elastomer cover on top of the taxel, only a fraction $\kappa \le 1$ of the applied force reaches the sensor: $Q = -d_{33}\thinspace \kappa\thinspace F$. $\kappa$ depends on the taxel radius, the cover thickness and the contact radius, which grows with force. To extract $d_{33}$ from a measurement you must invert this model.
 
 ## The model
 
 The model by Seminara et al., used in [Fares et al. 2020](Paper-Notes-Fares-2020), treats a rigid spherical indenter of radius $R$ pressing on an elastic layer of thickness $h$ that is bonded to a rigid substrate:
 
-$$Q = -d_{33}\,\kappa\,F,\qquad \kappa = \frac{3}{2}\left(\frac{r_T}{h}\right)^2 \sigma\!\left(\frac{a}{h},\frac{r_T}{h}\right)$$
+$$Q = -d_{33}\thinspace \kappa\thinspace F,\qquad \kappa = \frac{3}{2}\left(\frac{r_T}{h}\right)^2 \sigma\negthinspace \left(\frac{a}{h},\frac{r_T}{h}\right)$$
 
 | Symbol | Meaning |
 |---|---|
@@ -17,7 +17,7 @@ $$Q = -d_{33}\,\kappa\,F,\qquad \kappa = \frac{3}{2}\left(\frac{r_T}{h}\right)^2
 
 The contact radius comes from Hertz theory:
 
-$$a^3 = \frac{3\,F\,R}{4\,E^*},\qquad E^* = \frac{E}{1-\nu^2}$$
+$$a^3 = \frac{3\thinspace F\thinspace R}{4\thinspace E^{\ast}},\qquad E^{\ast} = \frac{E}{1-\nu^2}$$
 
 *(Equation reconstructed from the paper's Eq. 3. Check it against the PDF if you use it quantitatively.)*
 

@@ -6,8 +6,8 @@
 
 ## Two equivalent representations
 
-- **Charge source** $q(t) = |d_{33}|\,F(t)$ in parallel with $C_p$.
-- **Current source** (Norton form) $i_s(t) = \dfrac{dq}{dt} = |d_{33}|\,\dot F(t)$ in parallel with $C_p$ and $R_p$. Current flows **only while the force changes**.
+- **Charge source** $q(t) = |d_{33}|\thinspace F(t)$ in parallel with $C_p$.
+- **Current source** (Norton form) $i_s(t) = \dfrac{dq}{dt} = |d_{33}|\thinspace \dot F(t)$ in parallel with $C_p$ and $R_p$. Current flows **only while the force changes**.
 
 ## Components
 

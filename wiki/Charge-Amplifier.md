@@ -8,7 +8,7 @@
 
 The op-amp keeps its inverting input at ≈ 0 V (**virtual ground**). The voltage across $C_s = C_p + C_c$ stays ≈ 0, so these capacitances do not charge, and **all the sensor current flows into $C_f$**:
 
-$$V_o = -\frac{1}{C_f}\int i_s\,dt = -\frac{Q}{C_f}$$
+$$V_o = -\frac{1}{C_f}\int i_s\thinspace dt = -\frac{Q}{C_f}$$
 
 For example, $C_f$ = 100 pF gives 10 mV/pC, so 2 N (≈ 50 pC) gives |V_o| ≈ 0.5 V, independent of the cable.
 
@@ -55,13 +55,13 @@ For example, GBW = 10 MHz, $C_s$ = 250 pF, $C_f$ = 100 pF gives $f_H$ ≈ 2.9 MH
 
 The op-amp voltage noise $e_n$ is amplified by the noise gain $1/\beta = 1 + C_s/C_f$. Referred to the input as a charge:
 
-$$q_n \approx e_n\,(C_s + C_f)$$
+$$q_n \approx e_n\thinspace (C_s + C_f)$$
 
 > **Every picofarad at the input increases the noise.** Keep traces short, put the front-end close to the sensor, and choose connectors with care. This is the reason for the finger-mounted boards (see [Interface Boards](Interface-Boards)).
 
 ### Choosing C_f
 
-- Small $C_f$ gives more gain but a smaller full scale $Q_{max} = C_f\,V_{swing}$.
+- Small $C_f$ gives more gain but a smaller full scale $Q_{max} = C_f\thinspace V_{swing}$.
 - Large $C_f$ gives more range, but small signals are lost in noise.
 
 Integrated front-ends let you **select $C_f$** (the "range").
