@@ -18,5 +18,13 @@ The elastomer spreads the force over neighbouring taxels and sets how much force
 
 *TODO (lab):* Dragon Skin grade used, thinner product, typical cover thickness, mould files.
 
+<!-- nav:start -->
+
+<sub>📍 PVDF Tactile Sensing · page 7 of 7</sub>
+
+⬅️ **Previous:** [Sensor Characterization (d33)](Sensor-Characterization-d33) &nbsp;·&nbsp; **Next section (Interface Electronics):** [Signal Chain and Requirements](Signal-Chain-and-Requirements) ➡️
+
+<!-- nav:end -->
+
 ---
 **Sources:** Dragon Skin preparation guide (lab repo)

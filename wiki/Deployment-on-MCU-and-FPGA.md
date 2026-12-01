@@ -12,3 +12,11 @@
 | Xilinx Zynq UltraScale+ ZCU106 | hls4ml + Vivado HLS 2018.2–2020.1 (Vitis HLS did not work) | [sie2024-FPGA-CRNN](https://github.com/cosmiclab-unige/sie2024-FPGA-CRNN) |
 | FPGA (real-time texture demo) | Rust UI, serial link at 3 Mbaud | 🔒 `iscas2026-demo-ui` |
 | MAX78000 | — | 🔒 `interface-pvdf-max78000-pcb` (board) |
+
+<!-- nav:start -->
+
+<sub>📍 Embedded Machine Learning · page 5 of 5</sub>
+
+⬅️ **Previous:** [Models and Training](Models-and-Training) &nbsp;·&nbsp; **Next section (Experimental Setups):** [Indentation Tests](Indentation-Tests) ➡️
+
+<!-- nav:end -->

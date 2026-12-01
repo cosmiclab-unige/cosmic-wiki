@@ -44,5 +44,13 @@ A trapezoidal indentation (4 N/s up to 2 N, 1 s hold, ramp down) read with diffe
 
 Finger acquisition board with a TIA front-end: see [Interface Boards](Interface-Boards).
 
+<!-- nav:start -->
+
+<sub>📍 Interface Electronics · page 4 of 10</sub>
+
+⬅️ **Previous:** [Charge Amplifier](Charge-Amplifier) &nbsp;·&nbsp; **Next:** [Switched Integrator and DDC232](Switched-Integrator-and-DDC232) ➡️
+
+<!-- nav:end -->
+
 ---
 **Sources:** Lecture handout, Sec. 3.4–3.6

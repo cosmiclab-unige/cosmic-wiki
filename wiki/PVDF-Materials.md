@@ -31,5 +31,13 @@ The film becomes piezoelectric only after **poling**. For the printed patches th
 - [Piezoelectricity Basics](Piezoelectricity-Basics)
 - [Sensor Characterization (d33)](Sensor-Characterization-d33)
 
+<!-- nav:start -->
+
+<sub>📍 PVDF Tactile Sensing · page 2 of 7</sub>
+
+⬅️ **Previous:** [Piezoelectricity Basics](Piezoelectricity-Basics) &nbsp;·&nbsp; **Next:** [Screen-Printed E-Skin](Screen-Printed-E-Skin) ➡️
+
+<!-- nav:end -->
+
 ---
 **Sources:** [Fares et al., Sensors 2020](https://doi.org/10.3390/s20041160) · Lecture handout, Sec. 1

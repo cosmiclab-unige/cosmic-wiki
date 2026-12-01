@@ -55,5 +55,13 @@ Average $d_{33}$ of the palm sensors (67 of 96 kept; ± standard error):
 - Misalignment of the indenter and taxel changes $\kappa$. Laser positioning was proposed as future work.
 - A decrease of $d_{33}$ over time could be used to track ageing or fatigue of the film.
 
+<!-- nav:start -->
+
+<sub>📍 PVDF Tactile Sensing · page 6 of 7</sub>
+
+⬅️ **Previous:** [Contact Mechanics Model](Contact-Mechanics-Model) &nbsp;·&nbsp; **Next:** [Elastomer Encapsulation](Elastomer-Encapsulation) ➡️
+
+<!-- nav:end -->
+
 ---
 **Sources:** [Fares et al., Sensors 2020](https://doi.org/10.3390/s20041160), Sec. 2.2, 3.2, 4 (table values cross-checked with the lecture handout, Table 1)

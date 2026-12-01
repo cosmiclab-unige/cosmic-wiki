@@ -15,6 +15,11 @@
 - **File name = page name**, with hyphens for spaces: `Charge-Amplifier.md` becomes the page "Charge Amplifier".
 - Page names must be **unique** (the wiki has a flat namespace).
 - Add the page to [`_Sidebar.md`](https://github.com/cosmiclab-unige/cosmic-wiki/blob/main/wiki/_Sidebar.md) and, if relevant, to [Home](Home).
+- Regenerate the **Previous / Next** navigation at the bottom of each page:
+  ```bash
+  python3 scripts/update_nav.py
+  ```
+  The reading order follows `_Sidebar.md`. Don't edit the block between `<!-- nav:start -->` and `<!-- nav:end -->` by hand.
 - Link to other pages with relative links: `[Charge Amplifier](Charge-Amplifier)`. Add `#section-name` to link to a section.
 
 ## Page template

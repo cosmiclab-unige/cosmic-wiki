@@ -75,5 +75,13 @@ $V_o(t)$ is a continuous voltage. Digitise it with an ordinary ADC (for example 
 - [Transimpedance Amplifier](Transimpedance-Amplifier): the same circuit with a different corner frequency.
 - [Choosing a Readout](Choosing-a-Readout)
 
+<!-- nav:start -->
+
+<sub>📍 Interface Electronics · page 3 of 10</sub>
+
+⬅️ **Previous:** [Voltage Readout](Voltage-Readout) &nbsp;·&nbsp; **Next:** [Transimpedance Amplifier](Transimpedance-Amplifier) ➡️
+
+<!-- nav:end -->
+
 ---
 **Sources:** Lecture handout, Sec. 3.1–3.3

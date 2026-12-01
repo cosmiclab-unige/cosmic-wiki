@@ -44,5 +44,13 @@ On the real skin a protective elastomer layer spreads the force, so only a fract
 - [PVDF Materials](PVDF-Materials)
 - [Sensor Electrical Model](Sensor-Electrical-Model)
 
+<!-- nav:start -->
+
+<sub>📍 PVDF Tactile Sensing · page 1 of 7</sub>
+
+⬅️ **Previous section (Getting Started):** [Reading List](Reading-List) &nbsp;·&nbsp; **Next:** [PVDF Materials](PVDF-Materials) ➡️
+
+<!-- nav:end -->
+
 ---
 **Sources:** Interface-electronics lecture handout, Sec. 1.1 ([lezione-elettronica-interfaccia-piezo](https://github.com/cosmiclab-unige/lezione-elettronica-interfaccia-piezo)) · [Fares et al., Sensors 2020](https://doi.org/10.3390/s20041160)

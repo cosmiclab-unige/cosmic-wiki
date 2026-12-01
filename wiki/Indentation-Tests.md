@@ -49,5 +49,13 @@ data/experiments/Fz_1N_V_100mm-s_X_20mm/
 
 *TODO (lab):* indenter tips available, mounting of skin samples, typical force and speed ranges per experiment type.
 
+<!-- nav:start -->
+
+<sub>📍 Experimental Setups · page 1 of 2</sub>
+
+⬅️ **Previous section (Embedded Machine Learning):** [Deployment on MCU and FPGA](Deployment-on-MCU-and-FPGA) &nbsp;·&nbsp; **Next:** [d33 Measurement Protocol](d33-Measurement-Protocol) ➡️
+
+<!-- nav:end -->
+
 ---
 **Sources:** sovol-printer-control, cartesian-loadcell-gui, cartesian-robot-fw READMEs · Lecture handout, Exercise 7. *Last surveyed 2026-12-01.*

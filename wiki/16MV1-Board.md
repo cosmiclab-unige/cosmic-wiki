@@ -62,5 +62,13 @@ The bottleneck is **front-end noise, offset stability and input parasitic capaci
 
 > **Rule of thumb:** choose an LSB a few times smaller than the analog noise. Beyond that, extra bits only cost data rate.
 
+<!-- nav:start -->
+
+<sub>📍 Interface Electronics · page 9 of 10</sub>
+
+⬅️ **Previous:** [Interface Boards](Interface-Boards) &nbsp;·&nbsp; **Next:** [Acquiring Data](Acquiring-Data) ➡️
+
+<!-- nav:end -->
+
 ---
 **Sources:** Lecture handout, Sec. 4.6–4.10 · 16MV1 schematic v1.4 (internal)

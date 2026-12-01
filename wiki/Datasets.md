@@ -18,3 +18,11 @@
 
 - Publish on Zenodo under the lab community. Don't commit large data to git.
 - Include a README with: board and firmware version, $t_{int}$/range or gain, channel map, sampling rate, units, and protocol.
+
+<!-- nav:start -->
+
+<sub>📍 Embedded Machine Learning · page 2 of 5</sub>
+
+⬅️ **Previous:** [EML Overview](EML-Overview) &nbsp;·&nbsp; **Next:** [Signal Processing and Features](Signal-Processing-and-Features) ➡️
+
+<!-- nav:end -->

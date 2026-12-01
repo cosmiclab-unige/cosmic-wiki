@@ -25,3 +25,11 @@ flowchart LR
 - [Models and Training](Models-and-Training)
 - [Deployment on MCU and FPGA](Deployment-on-MCU-and-FPGA)
 - Papers and code: [Lab Publications](Lab-Publications)
+
+<!-- nav:start -->
+
+<sub>📍 Embedded Machine Learning · page 1 of 5</sub>
+
+⬅️ **Previous section (Interface Electronics):** [Acquiring Data](Acquiring-Data) &nbsp;·&nbsp; **Next:** [Datasets](Datasets) ➡️
+
+<!-- nav:end -->

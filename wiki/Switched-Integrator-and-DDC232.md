@@ -96,5 +96,13 @@ $t_{int}$ is **not** a $\tau_f$: the sum is the same for any window length. It s
 
 Without $R_f$ and without reset, the integrator accumulates offset, bias current and drift, and saturates. The digital sum plays the role of an integrator that never saturates.
 
+<!-- nav:start -->
+
+<sub>📍 Interface Electronics · page 5 of 10</sub>
+
+⬅️ **Previous:** [Transimpedance Amplifier](Transimpedance-Amplifier) &nbsp;·&nbsp; **Next:** [ADC and Delta-Sigma](ADC-and-Delta-Sigma) ➡️
+
+<!-- nav:end -->
+
 ---
 **Sources:** Lecture handout, Sec. 4.1–4.6 · TI DDC232 datasheet SBAS331D

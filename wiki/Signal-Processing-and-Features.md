@@ -9,3 +9,11 @@
 - Windowing (window length, overlap) and normalisation.
 - Hand-crafted vs learned features.
 - Spike encoding for neuromorphic models.
+
+<!-- nav:start -->
+
+<sub>📍 Embedded Machine Learning · page 3 of 5</sub>
+
+⬅️ **Previous:** [Datasets](Datasets) &nbsp;·&nbsp; **Next:** [Models and Training](Models-and-Training) ➡️
+
+<!-- nav:end -->

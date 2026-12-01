@@ -35,5 +35,13 @@ $$a^3 = \frac{3\,F\,R}{4\,E^*},\qquad E^* = \frac{E}{1-\nu^2}$$
 - **Coupling.** In the validation the cover was held at its edge with double-sided tape and simply laid on the substrate. That is fine for normal indentation, but not representative of shear. A bonded cover and a model including the adhesive layers are listed as future work.
 - **Preload matters.** The charge per newton depends on the static preload, both through $a$ and because the measured $d_{33}$ itself decreases with preload.
 
+<!-- nav:start -->
+
+<sub>📍 PVDF Tactile Sensing · page 5 of 7</sub>
+
+⬅️ **Previous:** [Sensor Electrical Model](Sensor-Electrical-Model) &nbsp;·&nbsp; **Next:** [Sensor Characterization (d33)](Sensor-Characterization-d33) ➡️
+
+<!-- nav:end -->
+
 ---
 **Sources:** [Fares et al., Sensors 2020](https://doi.org/10.3390/s20041160), Sec. 2.3 · Lecture handout, Sec. 1.1

@@ -46,5 +46,13 @@ STM32H7, GAP9, MAX78000 and Xilinx Zynq UltraScale+ (ZCU106). See [Deployment on
 | Rust (egui) | live viewers and demo UIs |
 | ROS Noetic (Docker) | glove and neuromorphic nodes |
 
+<!-- nav:start -->
+
+<sub>📍 Getting Started · page 2 of 4</sub>
+
+⬅️ **Previous:** [Onboarding Checklist](Onboarding-Checklist) &nbsp;·&nbsp; **Next:** [Glossary and Notation](Glossary-and-Notation) ➡️
+
+<!-- nav:end -->
+
 ---
 **Sources:** org profile, repo READMEs, Fares et al. 2020. *Last surveyed 2026-12-01.*
